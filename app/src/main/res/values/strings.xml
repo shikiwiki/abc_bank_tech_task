@@ -2,13 +2,18 @@
     <string name="app_name">abc</string>
     <string name="statistics">Statistics</string>
     <string name="search_attractions">Search attractions…</string>
+    <string name="search_icon">search icon</string>
+    <string name="no_attraction_found">"No attractions found for '%1$s'"</string>
+    <string name="city_photo_format">%1$s photo</string>
     <string name="city_country_format">%1$s, %2$s</string>
-    <string name="current_destination">%1$d attractions</string>
+    <string name="attractions_format">%1$d attractions</string>
     <string name="top_characters">Top Characters:</string>
-    <string name="all_destinations">All Destinations</string>
     <string name="travel_statistics">Travel Statistics</string>
-    <string name="city_image">city image</string>
     <string name="in_city_format">In %1$s:</string>
     <string name="char_appears_format">"* '%1$s' appears %2$d times"</string>
     <string name="no_data_available">No data available</string>
+    <string name="clear_icon">clear icon</string>
+    <string name="retry">Retry</string>
+    <string name="error_load_data">Failed to load data. Please, try again.</string>
+    <string name="image">Image</string>
 </resources>
