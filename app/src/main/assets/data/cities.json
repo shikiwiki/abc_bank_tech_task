@@ -1,0 +1,1195 @@
+{
+  "pages": [
+    {
+      "id": 1,
+      "city": "Paris",
+      "country": "France",
+      "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+      "items": [
+        {
+          "id": "p1",
+          "title": "Eiffel Tower",
+          "description": "Iconic iron lattice tower",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1565881606991-789a8dff9dbb?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "p2",
+          "title": "Louvre Museum",
+          "description": "World's largest art museum",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "p3",
+          "title": "Notre-Dame Cathedral",
+          "description": "Gothic masterpiece",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1555425748-f780612e5634?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "p4",
+          "title": "Champs-Élysées",
+          "description": "Famous shopping avenue",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1520939817895-060bdaf4fe1b?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "p5",
+          "title": "Montmartre & Sacré-Cœur",
+          "description": "Artistic district",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1555993539-1732b0258235?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "p6",
+          "title": "Palace of Versailles",
+          "description": "Opulent royal palace",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1591289009723-aef0a1a8a211?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "p7",
+          "title": "Seine River Cruise",
+          "description": "Scenic boat tour",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1504214208698-ea1916a2195a?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "p8",
+          "title": "Arc de Triomphe",
+          "description": "Triumphal arch",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1550340499-a6c60fc8287c?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "p9",
+          "title": "Luxembourg Gardens",
+          "description": "Beautiful public park",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1560969184-10fe8719e047?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "p10",
+          "title": "Musée d'Orsay",
+          "description": "Impressionist masterpieces",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1632127255731-469370df58c3?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "p11",
+          "title": "Le Marais",
+          "description": "Trendy historic quarter",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1673806780510-e9e365704130?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "p12",
+          "title": "Sacré-Cœur Basilica",
+          "description": "Hilltop white basilica",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1661202740496-d21c81f95525?q=80&w=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "city": "Tokyo",
+      "country": "Japan",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1661914240950-b0124f20a5c1?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "t1",
+          "title": "Tokyo Skytree",
+          "description": "Tallest tower in Japan",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t2",
+          "title": "Shibuya Crossing",
+          "description": "Busiest pedestrian crossing",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t3",
+          "title": "Senso-ji Temple",
+          "description": "Ancient Buddhist temple",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1706813253696-10ee6332edd3?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "t4",
+          "title": "Meiji Shrine",
+          "description": "Shinto shrine in forest",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t5",
+          "title": "Tsukiji Outer Market",
+          "description": "Food heaven",
+          "category": "Food",
+          "imageUrl": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t6",
+          "title": "Akihabara",
+          "description": "Anime & electronics district",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1519181245277-cffeb31da2e3?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t7",
+          "title": "Shinjuku Gyoen",
+          "description": "National garden",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1522383225653-ed111181a951?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t8",
+          "title": "TeamLab Planets",
+          "description": "Immersive digital art",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1563089145-599997674d42?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t9",
+          "title": "Harajuku",
+          "description": "Fashion & youth culture",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1509909756405-be0199881695?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t10",
+          "title": "Imperial Palace",
+          "description": "Emperor's residence",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1480796927426-f609979314bd?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t11",
+          "title": "Asakusa",
+          "description": "Traditional atmosphere",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1570459027562-4a916cc6113f?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "t12",
+          "title": "Ginza",
+          "description": "Luxury shopping district",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1513407030348-c983a97b98d8?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "city": "New York",
+      "country": "USA",
+      "imageUrl": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9",
+      "items": [
+        {
+          "id": "n1",
+          "title": "Statue of Liberty",
+          "description": "Symbol of freedom",
+          "category": "Landmark",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1694475364942-b755ad751a40?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "n2",
+          "title": "Central Park",
+          "description": "Urban oasis",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "n3",
+          "title": "Times Square",
+          "description": "Neon capital",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1582760548598-0bccdf815aa2?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "n4",
+          "title": "Empire State Building",
+          "description": "Art Deco icon",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1555109307-f7d9da25c244?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "n5",
+          "title": "Brooklyn Bridge",
+          "description": "Iconic bridge",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1546436836-07a91091f160?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "n6",
+          "title": "Metropolitan Museum",
+          "description": "World-class art",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1665399319491-e3f198e8e60a?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "n7",
+          "title": "One World Trade Center",
+          "description": "Panoramic observatory",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1453284441168-8780c9f52097?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "n8",
+          "title": "High Line",
+          "description": "Elevated park",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "n9",
+          "title": "Broadway",
+          "description": "Theatre district",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1466500419182-8602dc906b51?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "n10",
+          "title": "5th Avenue",
+          "description": "Luxury shopping",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1522083165195-3424ed129620?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "n11",
+          "title": "Wall Street",
+          "description": "Financial heart",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1602536422477-f56ba7493ca6?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "n12",
+          "title": "Yankee Stadium",
+          "description": "Baseball temple",
+          "category": "Entertainment",
+          "imageUrl": "https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "city": "Dubai",
+      "country": "UAE",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1697729914552-368899dc4757?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "d1",
+          "title": "Burj Khalifa",
+          "description": "Tallest building",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1582672060674-bc2bd808a8b5?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "d2",
+          "title": "Dubai Mall",
+          "description": "Largest mall",
+          "category": "Shopping",
+          "imageUrl": "https://images.unsplash.com/photo-1567449303078-57ad995bd17a?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "d3",
+          "title": "Palm Jumeirah",
+          "description": "Man-made island",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "d4",
+          "title": "Desert Safari",
+          "description": "Dune bashing adventure",
+          "category": "Adventure",
+          "imageUrl": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "d5",
+          "title": "Burj Al Arab",
+          "description": "Sail-shaped luxury hotel",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "d6",
+          "title": "Dubai Fountain",
+          "description": "Largest choreographed fountain",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1571770095004-6b61b1cf308a?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "d7",
+          "title": "Global Village",
+          "description": "Cultural festival",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1671949047848-847819cdc705?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "d8",
+          "title": "Museum of the Future",
+          "description": "Innovative design",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1667592441284-b590021411e3?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "d9",
+          "title": "Dubai Marina",
+          "description": "Waterfront promenade",
+          "category": "Street",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1697729914552-368899dc4757?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "d10",
+          "title": "Atlantis Aquaventure",
+          "description": "Waterpark",
+          "category": "Entertainment",
+          "imageUrl": "https://images.unsplash.com/photo-1718568033936-7587dc709aa1?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "d11",
+          "title": "Souk Madinat Jumeirah",
+          "description": "Traditional souk",
+          "category": "Shopping",
+          "imageUrl": "https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "city": "Rome",
+      "country": "Italy",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1675975706513-9daba0ec12a8?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "r1",
+          "title": "Colosseum",
+          "description": "Ancient amphitheatre",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "r2",
+          "title": "Vatican Museums",
+          "description": "Sistine Chapel",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1586884542514-f6bef0283446?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "r3",
+          "title": "Trevi Fountain",
+          "description": "Baroque fountain",
+          "category": "Landmark",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1661962915628-cb4f8dddcca5?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "r4",
+          "title": "Pantheon",
+          "description": "Ancient Roman temple",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1614354987493-a010f414d0d1?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "r5",
+          "title": "Roman Forum",
+          "description": "Heart of ancient Rome",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1643759435882-29d5f3674c54?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "r6",
+          "title": "Spanish Steps",
+          "description": "Iconic staircase",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1636804907035-8ae6360f1d4f?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "r7",
+          "title": "Trastevere",
+          "description": "Charming bohemian district",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1569230516306-5a8cb5586399?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "r8",
+          "title": "Piazza Navona",
+          "description": "Baroque square",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1693824112057-4004bf54d328?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "r9",
+          "title": "Castel Sant'Angelo",
+          "description": "Historic fortress",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1512064444180-54b51a475aa7?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "r10",
+          "title": "Villa Borghese",
+          "description": "Park & gallery",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "r11",
+          "title": "Capitoline Museums",
+          "description": "Ancient sculptures",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1570353851129-991c14eb2736?q=80&w=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "city": "London",
+      "country": "UK",
+      "imageUrl": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad",
+      "items": [
+        {
+          "id": "l1",
+          "title": "Big Ben & Parliament",
+          "description": "Iconic clock tower",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1529655683826-aba9b3e77383?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "l2",
+          "title": "Tower of London",
+          "description": "Historic castle",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1533929736458-ca588d08c8be?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "l3",
+          "title": "British Museum",
+          "description": "World-class artifacts",
+          "category": "Culture",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1694475251117-25670174eb58?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "l4",
+          "title": "Buckingham Palace",
+          "description": "Royal residence",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1556821862-33ec0be5c2c0?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "l5",
+          "title": "London Eye",
+          "description": "Giant observation wheel",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1587659901518-7020d4413085?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "l6",
+          "title": "Tate Modern",
+          "description": "Modern art gallery",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1571657387796-ebb71f8b8d00?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "l7",
+          "title": "Hyde Park",
+          "description": "Largest Royal Park",
+          "category": "Nature",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1681377835632-fe537691f5f3?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "l8",
+          "title": "Covent Garden",
+          "description": "Vibrant market district",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1526129318478-62ed807ebdf9?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "l9",
+          "title": "The Shard",
+          "description": "Tallest building in UK",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "l10",
+          "title": "Natural History Museum",
+          "description": "Dinosaurs & science",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1661108181859-c7932252796b?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "l11",
+          "title": "Westminster Abbey",
+          "description": "Royal church",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1555993539-1732b0258235?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "city": "Sydney",
+      "country": "Australia",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1697730198238-48ee2f2fe1b7?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "s1",
+          "title": "Sydney Opera House",
+          "description": "Architectural masterpiece",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1624138784614-87fd1b6528f8?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "s2",
+          "title": "Sydney Harbour Bridge",
+          "description": "Iconic steel arch",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1598948485421-33a1655d3c18?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "s3",
+          "title": "Bondi Beach",
+          "description": "Famous surf beach",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1551955682-78a3c53ab544?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "s4",
+          "title": "Royal Botanic Garden",
+          "description": "Beautiful harbourside gardens",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "s5",
+          "title": "Taronga Zoo",
+          "description": "Wildlife with harbour views",
+          "category": "Entertainment",
+          "imageUrl": "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "s6",
+          "title": "Manly Beach",
+          "description": "Scenic ferry destination",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1722249218194-670990edc703?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "s7",
+          "title": "Darling Harbour",
+          "description": "Vibrant waterfront",
+          "category": "Street",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1733266928479-0962a2ea5b03?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "s8",
+          "title": "Art Gallery of NSW",
+          "description": "Major art museum",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1767249813208-9c1b14a8edef?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "s9",
+          "title": "Blue Mountains",
+          "description": "Day trip to stunning nature",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "s10",
+          "title": "Queen Victoria Building",
+          "description": "Historic shopping",
+          "category": "Shopping",
+          "imageUrl": "https://images.unsplash.com/photo-1548919973-5cef591cdbc9?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "city": "Barcelona",
+      "country": "Spain",
+      "imageUrl": "https://images.unsplash.com/photo-1583422409516-2895a77efded?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "b1",
+          "title": "Sagrada Familia",
+          "description": "Gaudi's unfinished masterpiece",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1523531294919-4bcd7c65e216?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "b2",
+          "title": "Park Güell",
+          "description": "Whimsical Gaudi park",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1688680436936-0175962af721?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "b3",
+          "title": "La Rambla",
+          "description": "Famous pedestrian street",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "b4",
+          "title": "Barcelona Cathedral",
+          "description": "Gothic cathedral",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1720123384012-0009a9a172fe?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "b5",
+          "title": "Casa Batlló",
+          "description": "Gaudi's architectural gem",
+          "category": "Landmark",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1676637000073-5829b51b85ef?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "b6",
+          "title": "Picasso Museum",
+          "description": "Works of Pablo Picasso",
+          "category": "Culture",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1658506813192-074af2c51d66?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "b7",
+          "title": "Barceloneta Beach",
+          "description": "Popular city beach",
+          "category": "Nature",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1676528716949-99ad31eb406b?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "b8",
+          "title": "Montjuïc",
+          "description": "Hill with castle & views",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1672251773545-070a9b0da42c?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "b9",
+          "title": "Camp Nou",
+          "description": "FC Barcelona stadium",
+          "category": "Entertainment",
+          "imageUrl": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "b10",
+          "title": "Magic Fountain",
+          "description": "Spectacular light show",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1582538773937-467d9c69d668?q=80&w=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "city": "Istanbul",
+      "country": "Turkey",
+      "imageUrl": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "i1",
+          "title": "Hagia Sophia",
+          "description": "Historic mosque & museum",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "i2",
+          "title": "Blue Mosque",
+          "description": "Stunning Ottoman architecture",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "i3",
+          "title": "Grand Bazaar",
+          "description": "Historic covered market",
+          "category": "Shopping",
+          "imageUrl": "https://images.unsplash.com/photo-1527838832700-5059252407fa?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "i4",
+          "title": "Topkapi Palace",
+          "description": "Former Ottoman residence",
+          "category": "History",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1678580415107-85c783c39cc4?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "i5",
+          "title": "Bosphorus Cruise",
+          "description": "Scenic strait tour",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "i6",
+          "title": "Galata Tower",
+          "description": "Medieval stone tower",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1598257006460-4cd5d043cf49?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "i7",
+          "title": "Basilica Cistern",
+          "description": "Ancient underground reservoir",
+          "category": "History",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1697729579479-e8a3be6ccf98?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "i8",
+          "title": "Spice Bazaar",
+          "description": "Vibrant spice market",
+          "category": "Shopping",
+          "imageUrl": "https://images.unsplash.com/photo-1629649407271-2dac934c1f1b?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "i9",
+          "title": "Dolmabahçe Palace",
+          "description": "Opulent 19th century palace",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1647533459125-9ffc9b06ab0e?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "i10",
+          "title": "Istiklal Avenue",
+          "description": "Pedestrian shopping street",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1641893548669-0962a2ea5b03?q=80&w=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "city": "Bangkok",
+      "country": "Thailand",
+      "imageUrl": "https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "bk1",
+          "title": "Grand Palace",
+          "description": "Former royal residence",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1563492065599-3520f775eeed?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "bk2",
+          "title": "Wat Arun",
+          "description": "Temple of Dawn",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "bk3",
+          "title": "Wat Pho",
+          "description": "Reclining Buddha temple",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1644027615290-06280cdefd0e?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "bk4",
+          "title": "Chatuchak Weekend Market",
+          "description": "Huge open-air market",
+          "category": "Shopping",
+          "imageUrl": "https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "bk5",
+          "title": "Chao Phraya River",
+          "description": "Iconic river cruise",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "bk6",
+          "title": "Lumpini Park",
+          "description": "Large urban park",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1585245470721-f3ee44a9dda8?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "bk7",
+          "title": "Khao San Road",
+          "description": "Backpacker hub",
+          "category": "Street",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1711992368796-03c82353e85e?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "bk8",
+          "title": "Jim Thompson House",
+          "description": "Traditional Thai architecture",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "bk9",
+          "title": "Siam Paragon",
+          "description": "Luxury shopping mall",
+          "category": "Shopping",
+          "imageUrl": "https://images.unsplash.com/photo-1676225097436-c7a7d1e7667d?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "bk10",
+          "title": "Temple of the Emerald Buddha",
+          "description": "Most sacred temple",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "city": "Cairo",
+      "country": "Egypt",
+      "imageUrl": "https://images.unsplash.com/photo-1539768942893-daf53e448371",
+      "items": [
+        {
+          "id": "c1",
+          "title": "Pyramids of Giza",
+          "description": "Ancient wonders",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1539650116574-8efeb43e2750?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "c2",
+          "title": "Sphinx",
+          "description": "Mysterious limestone statue",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1562679299-266edbefd6d7?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "c3",
+          "title": "Egyptian Museum",
+          "description": "Huge collection of antiquities",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "c4",
+          "title": "Khan el-Khalili",
+          "description": "Historic bazaar",
+          "category": "Shopping",
+          "imageUrl": "https://images.unsplash.com/photo-1710211288826-b7df3ab71588?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "c5",
+          "title": "Citadel of Saladin",
+          "description": "Medieval fortress",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1710659765214-71843ff2d4b6?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "c6",
+          "title": "Al-Azhar Mosque",
+          "description": "Historic Islamic university",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1559306097-18a1e7c3ffaa?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "c7",
+          "title": "Nile River Cruise",
+          "description": "Scenic boat ride",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1680356217112-dad9300ce49d?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "c8",
+          "title": "Saqqara Necropolis",
+          "description": "Ancient burial ground",
+          "category": "History",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1694475222001-b10ed72025a5?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "c9",
+          "title": "Coptic Cairo",
+          "description": "Old Christian district",
+          "category": "Culture",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1697729777503-5a6ff8d6d877?q=80&w=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5",
+      "items": [
+        {
+          "id": "rio1",
+          "title": "Christ the Redeemer",
+          "description": "Iconic statue",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "rio2",
+          "title": "Copacabana Beach",
+          "description": "Famous beach",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1596573677494-accc8fbe89e8?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "rio3",
+          "title": "Ipanema Beach",
+          "description": "Upscale beach area",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1701397166070-9c5b9115daf4?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "rio4",
+          "title": "Sugarloaf Mountain",
+          "description": "Cable car views",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "rio5",
+          "title": "Tijuca National Park",
+          "description": "Urban rainforest",
+          "category": "Nature",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1669887010550-b29c6afef045?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "rio6",
+          "title": "Escadaria Selarón",
+          "description": "Colorful staircase",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1693497163603-8311f0d6a6b9?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "rio7",
+          "title": "Maracanã Stadium",
+          "description": "Historic football arena",
+          "category": "Entertainment",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1697730030651-3a7aa391b9d6?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "rio8",
+          "title": "Lapa District",
+          "description": "Nightlife & samba",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "rio9",
+          "title": "Botanical Garden",
+          "description": "Beautiful tropical garden",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "city": "Cape Town",
+      "country": "South Africa",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1697730061063-ad499e343f26?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "ct1",
+          "title": "Table Mountain",
+          "description": "Iconic flat-top mountain",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "ct2",
+          "title": "Cape of Good Hope",
+          "description": "Southern tip of Africa",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1552596160-2972cb5d9fc2?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "ct3",
+          "title": "Robben Island",
+          "description": "Historic prison museum",
+          "category": "History",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1668883189361-9c754861dbd6?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "ct4",
+          "title": "V&A Waterfront",
+          "description": "Vibrant harbour area",
+          "category": "Street",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1697730061063-ad499e343f26?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "ct5",
+          "title": "Kirstenbosch Gardens",
+          "description": "World-class botanical garden",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "ct6",
+          "title": "Signal Hill",
+          "description": "Panoramic sunset views",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1484591974057-265bb767ef71?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "ct7",
+          "title": "Bo-Kaap",
+          "description": "Colorful Malay quarter",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "ct8",
+          "title": "Two Oceans Aquarium",
+          "description": "Marine life",
+          "category": "Entertainment",
+          "imageUrl": "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "ct9",
+          "title": "Chapman's Peak Drive",
+          "description": "Scenic coastal road",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1673690129045-a6ad0b657e88?q=80&w=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "city": "Santorini",
+      "country": "Greece",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1661964149725-fbf14eabd38c?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "san1",
+          "title": "Oia Village",
+          "description": "Iconic white & blue houses",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "san2",
+          "title": "Fira",
+          "description": "Capital with caldera views",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1568454537842-d933259bb258?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "san3",
+          "title": "Red Beach",
+          "description": "Unique volcanic sand beach",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "san4",
+          "title": "Ancient Thera",
+          "description": "Archaeological site",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1664112115778-0ed2f2da97e2?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "san5",
+          "title": "Akrotiri",
+          "description": "Minoan archaeological site",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1591289009723-aef0a1a8a211?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "san6",
+          "title": "Wine Tasting Tour",
+          "description": "Volcanic soil vineyards",
+          "category": "Food",
+          "imageUrl": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "san7",
+          "title": "Caldera Boat Tour",
+          "description": "Scenic sea views",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "san8",
+          "title": "Black Beach",
+          "description": "Volcanic pebble beach",
+          "category": "Nature",
+          "imageUrl": "https://plus.unsplash.com/premium_photo-1720886073487-528ea3cf56cc?q=80&w=800&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "city": "Marrakech",
+      "country": "Morocco",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1673415819362-c2ca640bfafe?q=80&w=800&fit=crop",
+      "items": [
+        {
+          "id": "m1",
+          "title": "Jemaa el-Fnaa Square",
+          "description": "Vibrant market square",
+          "category": "Street",
+          "imageUrl": "https://images.unsplash.com/photo-1664346288114-ee72907d2c52?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "m2",
+          "title": "Koutoubia Mosque",
+          "description": "Landmark minaret",
+          "category": "Landmark",
+          "imageUrl": "https://images.unsplash.com/photo-1716146743408-474521ee8039?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "m3",
+          "title": "Medina of Marrakech",
+          "description": "Historic walled city",
+          "category": "Culture",
+          "imageUrl": "https://images.unsplash.com/photo-1531230689007-0b32d7a7c33e?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "m4",
+          "title": "Majorelle Garden",
+          "description": "Beautiful botanical garden",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1729456229097-e60798212180?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "m5",
+          "title": "Bahia Palace",
+          "description": "19th century palace",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1663297824621-27c5ff4cc826?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "m6",
+          "title": "Saadian Tombs",
+          "description": "Ornate royal tombs",
+          "category": "History",
+          "imageUrl": "https://images.unsplash.com/photo-1569440703809-b6dc9ec25ed2?q=80&w=800&fit=crop"
+        },
+        {
+          "id": "m7",
+          "title": "Souks of Marrakech",
+          "description": "Traditional markets",
+          "category": "Shopping",
+          "imageUrl": "https://images.unsplash.com/photo-1517821099606-cef63a9bcda6?q=80&w=1836&fit=crop"
+        },
+        {
+          "id": "m8",
+          "title": "Menara Gardens",
+          "description": "Olive grove & pavilion",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800&h=800&fit=crop"
+        },
+        {
+          "id": "m9",
+          "title": "Atlas Mountains Day Trip",
+          "description": "Scenic mountain excursion",
+          "category": "Nature",
+          "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&h=800&fit=crop"
+        }
+      ]
+    }
+  ]
+}
